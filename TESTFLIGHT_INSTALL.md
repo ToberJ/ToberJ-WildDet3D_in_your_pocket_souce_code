@@ -1,5 +1,7 @@
 # TestFlight Installation Guide
 
+**Install link: [https://testflight.apple.com/join/spA9V8h1](https://testflight.apple.com/join/spA9V8h1)**
+
 ## Prerequisites
 
 - iPhone with iOS 17.0 or later
@@ -11,7 +13,7 @@
    Open the App Store, search "TestFlight", and install Apple's official beta testing app.
 
 2. **Open the Invite Link**
-   Tap the TestFlight invite link you received (it looks like `https://testflight.apple.com/join/...`). It will open in TestFlight automatically.
+   Tap the invite link: [https://testflight.apple.com/join/spA9V8h1](https://testflight.apple.com/join/spA9V8h1). It will open in TestFlight automatically.
 
 3. **Accept the Invite**
    Tap **Accept** to join the beta test, then tap **Install** to download the app.
